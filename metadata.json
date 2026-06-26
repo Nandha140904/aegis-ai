@@ -1,0 +1,6 @@
+{
+  "name": "Aegis AI Hedge Fund",
+  "description": "Autonomous AI Hedge Fund Operating System led by Supreme Agent AEGIS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
